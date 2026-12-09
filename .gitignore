@@ -1,0 +1,13 @@
+﻿# Compiled classes
+out/
+*.class
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*
+
+# Local-only files with personal details
+private/
